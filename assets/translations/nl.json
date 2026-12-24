@@ -51,7 +51,7 @@
     "create": {
       "document": "Nieuw document",
       "empty-file": "Leeg bestand...",
-      "folder": "Nieuw bestand...",
+      "folder": "Nieuwe folder...",
       "link": "Maak link..."
     },
     "folder": {
